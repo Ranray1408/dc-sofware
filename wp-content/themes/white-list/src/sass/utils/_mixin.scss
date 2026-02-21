@@ -1,0 +1,109 @@
+@mixin break($point) {
+    @if $point == min1920 {
+        @media only screen and (min-width : 1920px) {
+            @content;
+        }
+
+    }@else if $point == min1200 {
+        @media only screen and (min-width : 1200px) {
+            @content;
+        }
+    }@else if $point == large1920 {
+        @media only screen and (max-width : 1920px) {
+            @content;
+        }
+    } @else if $point == large1750 {
+        @media only screen and (max-width : 1750px) {
+            @content;
+        }
+    } @else if $point == large1650 {
+        @media only screen and (max-width : 1680px) {
+            @content;
+        }
+    } @else if $point == large1470 { // * 15"
+        @media only screen and (max-width : 1470px) {
+            @content;
+        }
+    } @else if $point == large1370 {
+        @media only screen and (max-width : 1370px) {
+            @content;
+        }
+    } @else if $point == desktop { // * 12"
+        @media only screen and (max-width : 1199px) {
+            @content;
+        }
+    } @else if $point == tablet { // * tablet portrait
+        @media only screen and (max-width : 1030px) {
+            @content;
+        }
+    } @else if $point == medium { // * tablet portrait
+        @media only screen and (max-width : 991px) {
+            @content;
+        }
+    } @else if $point == medium-second {
+        @media only screen and (max-width : 950px) {
+            @content;
+        }
+    } @else if $point == medium850 { // * big mobile
+        @media only screen and (max-width : 850px) {
+            @content;
+        }
+    } @else if $point == small { // * mobile landscape
+        @media only screen and (max-width : 768px) {
+            @content;
+        }
+    } @else if $point == ss-small {
+        @media only screen and (max-width : 670px) {
+            @content;
+        }
+    } @else if $point == s-small {
+        @media only screen and (max-width : 570px) {
+            @content;
+        }
+    } @else if $point == x-small { // * mobile portrait
+        @media only screen and (max-width : 480px) {
+            @content;
+        }
+    } @else if $point == super-small {
+        @media only screen and (max-width : 415px) {
+            @content;
+        }
+    } @else if $point == small-330 {  /* Iphone 5 */
+        @media only screen and (max-width : 330px) {
+            @content;
+        }
+    } @else if $point == small-375 {  /* Iphone 5 */
+        @media only screen and (max-width : 375px) {
+            @content;
+        }
+    }
+
+    @if $point == height-less-960 {
+        @media only screen and (max-height : 960px) {
+            @content;
+        }
+    }
+    @else if $point == height-less-860 {
+        @media only screen and (max-height : 860px) {
+            @content;
+        }
+    }
+}
+
+@mixin custom_break($point_value) {
+    @media only screen and (max-width: $point_value) {
+        @content;
+    }
+}
+
+@mixin hover-support {
+  @media (hover: hover) {
+    &:hover {
+      @content;
+    }
+  }
+
+  &:active {
+    @content;
+  }
+}

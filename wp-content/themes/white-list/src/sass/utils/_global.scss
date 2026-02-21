@@ -1,0 +1,332 @@
+:root {
+    --primary-font: 'Roboto Slab', serif;
+    --second-font: 'Fira Sans', sans-serif;
+    --theme-body-color: #101010;
+    --color-accent: #6b74c7;
+    --color-second-accent: #0e1025;
+
+    --menu-color: rgba(28, 33, 74, 0.5);
+    --menu-color-solid: rgba(28, 33, 74);
+    --menu-color1: #dcdcdc;
+
+    --button-text-color-hover: #fff;
+    --text-color: #f2f2f2;
+    --no-active-menu-bg: #2F2F2F;
+
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    font-size: 16px;
+    font-family: var(--primary-font);
+    color: var(--text-color);
+    background-color: var(--theme-body-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    &.popup-opened {
+        overflow: hidden;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+svg {
+    pointer-events: none;
+}
+
+a {
+
+    @include hover-support {
+        color: var(--button-color);
+    }
+}
+
+a,
+button {
+    cursor: pointer;
+    transition-duration: 0.2s;
+    transition-property: background-color, color, border-color, box-shadow, opacity, linear-gradient;
+    transition-timing-function: ease-in-out;
+
+    &:disabled {
+        pointer-events: none;
+        opacity: 0.6;
+    }
+}
+
+input[type="submit"] {
+    &:disabled {
+        pointer-events: none;
+        opacity: 0.6;
+    }
+}
+
+
+img {
+    max-width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.viewed {
+    .from-left {
+        animation: from-left 1s ease-out forwards;
+    }
+
+    .from-right {
+        animation: from-right 1s ease-out forwards;
+    }
+}
+
+@keyframes from-left {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes from-right {
+    0% {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.container {
+    --container-max: 1680px;
+    width: 100%;
+    max-width: var(--container-max);
+    padding-left: 16px;
+    padding-right: 16px;
+    margin: 0 auto;
+    position: relative;
+
+    @media (max-width: 1680px) {
+        --container-max: 1480px;
+    }
+
+    @media (max-width: 1360px) {
+        --container-max: 1200px;
+    }
+
+
+    @media (max-width: 1280px) {
+        --container-max: 1140px;
+    }
+
+    @media (max-width: 1140px) {
+        --container-max: 960px;
+    }
+
+    @media (max-width: 991px) {
+        --container-max: 768px;
+    }
+
+    @media (max-width: 768px) {
+        --container-max: 670px;
+    }
+
+    @media (max-width: 576px) {
+        --container-max: 100%;
+    }
+}
+
+
+
+.primary-btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    object-fit: contain;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.25   ;
+    background-color: var(--color-accent);
+    border: 1px solid var(--color-accent);
+
+    @include hover-support {
+        background-color: var(--color-second-accent);
+    }
+}
+
+.dark-btn-hover {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-second-accent);
+    border-radius: 8px;
+    padding: 8px;
+    border: 1px solid var(--color-second-accent);
+
+    @include hover-support {
+        background-color: var(--color-accent);
+    }
+}
+
+.swiper-same-height {
+    .swiper-container {
+        display: flex;
+        align-items: stretch;
+        /* Stretches items to fit the tallest one */
+    }
+
+    .swiper-slide {
+        height: auto;
+        /* Ensures slide content fills the available height */
+    }
+}
+
+.breakout-right {
+    position: relative;
+    width: calc(100vw - ((100vw - var(--container-max)) / 2));
+    margin-right: calc(-1 * (100vw - var(--container-max)) / 2);
+}
+
+textarea {
+    height: 132px;
+    resize: none;
+}
+
+textarea,
+input[type="number"],
+input[type="date"],
+input[type="text"] {
+
+
+    @media screen and (max-width: 768px) {
+        padding: 17px 16px;
+    }
+
+    &.not-valid {
+        background-color: #fcb4b4;
+    }
+
+    &:hover {}
+
+    &:focus {
+
+        outline: none;
+    }
+
+    &::placeholder {}
+}
+
+
+input[type="submit"] {
+
+}
+
+
+
+.lang-select {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    background-color: var(--color-second-accent);
+}
+
+/* Hide checkbox but KEEP it clickable via label */
+.lang-toggle {
+    position: absolute;
+    opacity: 0;
+}
+
+/* Button */
+.lang-current {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 700;
+
+    user-select: none;
+
+    svg {
+        transition: transform 0.3s ease;
+    }
+}
+
+/* Dropdown */
+.lang-options {
+    position: absolute;
+    top: calc(100%);
+    left: 0;
+    min-width: 100%;
+    list-style: none;
+    margin: 0;
+    padding: 10px 0 0;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 10;
+
+    li a {
+        display: block;
+        padding: 8px 14px;
+        text-transform: uppercase;
+        text-decoration: none;
+
+        &:hover {}
+    }
+}
+
+/* =========================
+   OPEN STATES
+   ========================= */
+
+/* Hover (desktop) */
+.lang-select:hover .lang-options {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Checkbox (touch / keyboard) */
+.lang-toggle:checked~.lang-options {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Arrow rotate (both cases) */
+.lang-select:hover .lang-current svg,
+.lang-toggle:checked+.lang-current svg {
+    transform: rotate(180deg);
+}
+
+.onetap-container-toggle {
+    display: none !important;
+
+}

@@ -24,6 +24,9 @@ class WP_Rock_Blocks {
         'block-client-slider' => array(
             'title'      => 'Block - Client slider',
         ),
+        'block-products' => array(
+            'title'      => 'Block - Products',
+        ),
     );
 
     /**

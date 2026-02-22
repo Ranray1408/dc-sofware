@@ -25,7 +25,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    overflow-y: hidden;
+    overflow-x: hidden;
 
     &.popup-opened {
         overflow: hidden;
@@ -370,4 +370,30 @@ input[type="submit"] {}
 .onetap-container-toggle {
     display: none !important;
 
+}
+
+.swiper-pagination-bullets {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 128px;
+    width: 100%;
+    gap: 8px;
+
+    .swiper-pagination-bullet {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background-color: var(--menu-color1);
+        transition: 0.3s width ease-in-out;
+
+        &.swiper-pagination-bullet-active {
+            width: 32px;
+            border-radius: 50px;
+            background-color: var(--color-accent);
+        }
+    }
 }

@@ -20,7 +20,10 @@ class WP_Rock_Blocks {
     public $blocks = array(
         'block-hero' => array(
             'title'      => 'Block - Hero',
-        )
+        ),
+        'block-client-slider' => array(
+            'title'      => 'Block - Client slider',
+        ),
     );
 
     /**

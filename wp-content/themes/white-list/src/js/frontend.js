@@ -1,5 +1,5 @@
-import { FormValidator } from "./components/FormValidator";
-import { arrowUpBtn, dynamicHight, primaryMenu } from "./utils/helpers";
+import { clientSlider } from "./components/sliders";
+import { primaryMenu } from "./utils/helpers";
 import Popup from "./utils/popup-window";
 
 // Styles entry
@@ -13,6 +13,7 @@ const onLoad = () => {
 
 	primaryMenu();
 
+	clientSlider();
 
 };
 

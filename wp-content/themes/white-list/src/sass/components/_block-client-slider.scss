@@ -1,0 +1,50 @@
+.client-slider {
+	padding: 50px 0;
+
+
+	&__slider-wrapper {
+		display: flex;
+
+		@media screen and (max-width: 1470px) {
+			flex-direction: column;
+		}
+	}
+
+	&__title {
+		font-family: var(--primary-font);
+		font-size: 32px;
+		font-weight: 800;
+		line-height: 1;
+		color: var(--text-color);
+		max-width: 270px;
+		width: 100%;
+		margin-right: 50px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+
+
+		@media screen and (max-width: 1470px) {
+			margin-right: 0;
+			margin-bottom: 16px;
+			max-width: 100%;
+			font-size: 28px;
+		}
+
+		@media screen and (max-width: 768px) {
+			font-size: 24px;
+		}
+
+		@media screen and (max-width: 670px) {
+			font-size: 20px;
+		}
+	}
+
+	&__client-slider {
+		width: 100%;
+	}
+
+	.swiper-pagination-bullets {
+		margin: 24px auto 0;
+	}
+}

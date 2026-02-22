@@ -5,34 +5,37 @@ h4,
 h5,
 h6 {
 	font-family: var(--primary-font);
-	font-weight: 700;
+	font-weight: 800;
 	line-height: 1;
 
 	strong,
 	b {
-
+		font-weight: 700;
 	}
 
 }
 
 h1 {
-	font-size: 88px;
-	color: #f2f2f2;
+	font-size: 64px;
+	font-weight: 800;
+	line-height: 1;
+	color: var(--text-color);
+
 
 	@media screen and (max-width: 1570px) {
-		font-size: 76px;
-	}
-
-	@media screen and (max-width: 1470px) {
-		font-size: 66px;
-	}
-
-	@media screen and (max-width: 1200px) {
 		font-size: 56px;
 	}
 
-	@media screen and (max-width: 670px) {
+	@media screen and (max-width: 1470px) {
 		font-size: 48px;
+	}
+
+	@media screen and (max-width: 1200px) {
+		font-size: 38px;
+	}
+
+	@media screen and (max-width: 670px) {
+		font-size: 32px;
 	}
 }
 

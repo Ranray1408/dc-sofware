@@ -18,21 +18,9 @@ class WP_Rock_Blocks {
      * @var array[]
      */
     public $blocks = array(
-        'block-donat-section' => array(
-            'title'      => 'Block - Donat section',
-        ),
-        'block-about-us' => array(
-            'title'      => 'Block - About us',
-        ),
-        'block-results' => array(
-            'title'      => 'Block - Results',
-        ),
-        'block-partnership' => array(
-            'title'      => 'Block - Partnership',
-        ),
-        'block-car-animation' => array(
-            'title'      => 'Block - Car animation',
-        ),
+        'block-hero' => array(
+            'title'      => 'Block - Hero',
+        )
     );
 
     /**

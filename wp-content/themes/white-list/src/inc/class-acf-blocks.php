@@ -27,6 +27,9 @@ class WP_Rock_Blocks {
         'block-products' => array(
             'title'      => 'Block - Products',
         ),
+        'block-about-us' => array(
+            'title'      => 'Block - About us',
+        ),
     );
 
     /**

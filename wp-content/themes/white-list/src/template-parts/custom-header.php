@@ -49,7 +49,7 @@ $close_svg = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns=
 
 <header class="header js-toggle-menu-elem">
 	<div class="container">
-		<div class="header__inner js-container">
+		<div class="header__inner js-container glass-bg">
 			<?php
 			if (!empty($logo)) {
 				echo '<a href="' . get_site_url() . '" class="header__logo">

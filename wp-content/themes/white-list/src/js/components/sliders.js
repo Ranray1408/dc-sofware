@@ -6,7 +6,7 @@ import 'swiper/css';
 
 export const clientSlider = () => {
 	new Swiper('.js-client-slider', {
-		modules: [ Pagination ],
+		modules: [ Navigation ],
 		slidesPerView: 3.5,
 		spaceBetween: 16,
 		// If we need pagination
@@ -21,6 +21,24 @@ export const clientSlider = () => {
 			},
 			768: {
 				slidesPerView: 4.5,
+			},
+		}
+	});
+}
+
+export const newsSlider = () => {
+	new Swiper('.js-news-slider', {
+		modules: [ Navigation ],
+		slidesPerView: 2.5,
+		spaceBetween: 16,
+		navigation: {
+			nextEl: '.news-swiper-button-next',
+			prevEl: '.news-swiper-button-prev',
+		},
+		breakpoints: {
+			1200: {
+				spaceBetween: 24,
+				slidesPerView: 3.5,
 			},
 		}
 	});

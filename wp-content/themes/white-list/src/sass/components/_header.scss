@@ -2,27 +2,27 @@
 	padding: 16px 0;
 	position: relative;
 
-	&:after {
-		content: '';
-		display: block;
-		height: 900px;
-		width: 900px;
-		left: 170px;
-		position: absolute;
-		top: -190px;
-		z-index: -1;
-		border-radius: 50%;
-		background-repeat: no-repeat;
-		background-position: center center;
-		background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTExNiIgaGVpZ2h0PSI3MjciIHZpZXdCb3g9IjAgMCAxMTE2IDcyNyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgb3BhY2l0eT0iMC45IiBmaWx0ZXI9InVybCgjZmlsdGVyMF9mXzEwMDQzNl8xMzMyKSI+CjxlbGxpcHNlIGN4PSI0MjMuMjkyIiBjeT0iMTM3LjEyNCIgcng9IjM1OC4yMjEiIHJ5PSIzNjcuNzM0IiB0cmFuc2Zvcm09InJvdGF0ZSgyLjE4NDk0IDQyMy4yOTIgMTM3LjEyNCkiIGZpbGw9IiMwRTEwMjUiLz4KPC9nPgo8ZGVmcz4KPGZpbHRlciBpZD0iZmlsdGVyMF9mXzEwMDQzNl8xMzMyIiB4PSItMjY4Ljk0NyIgeT0iLTU2NC42MDEiIHdpZHRoPSIxMzg0LjQ4IiBoZWlnaHQ9IjE0MDMuNDUiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIj4KPGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz4KPGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz4KPGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMTY3IiByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMTAwNDM2XzEzMzIiLz4KPC9maWx0ZXI+CjwvZGVmcz4KPC9zdmc+Cg==');
+	// &:after {
+	// 	content: '';
+	// 	display: block;
+	// 	height: 900px;
+	// 	width: 900px;
+	// 	left: 170px;
+	// 	position: absolute;
+	// 	top: -190px;
+	// 	z-index: -1;
+	// 	border-radius: 50%;
+	// 	background-repeat: no-repeat;
+	// 	background-position: center center;
+	// 	background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTExNiIgaGVpZ2h0PSI3MjciIHZpZXdCb3g9IjAgMCAxMTE2IDcyNyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgb3BhY2l0eT0iMC45IiBmaWx0ZXI9InVybCgjZmlsdGVyMF9mXzEwMDQzNl8xMzMyKSI+CjxlbGxpcHNlIGN4PSI0MjMuMjkyIiBjeT0iMTM3LjEyNCIgcng9IjM1OC4yMjEiIHJ5PSIzNjcuNzM0IiB0cmFuc2Zvcm09InJvdGF0ZSgyLjE4NDk0IDQyMy4yOTIgMTM3LjEyNCkiIGZpbGw9IiMwRTEwMjUiLz4KPC9nPgo8ZGVmcz4KPGZpbHRlciBpZD0iZmlsdGVyMF9mXzEwMDQzNl8xMzMyIiB4PSItMjY4Ljk0NyIgeT0iLTU2NC42MDEiIHdpZHRoPSIxMzg0LjQ4IiBoZWlnaHQ9IjE0MDMuNDUiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIj4KPGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz4KPGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz4KPGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMTY3IiByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMTAwNDM2XzEzMzIiLz4KPC9maWx0ZXI+CjwvZGVmcz4KPC9zdmc+Cg==');
 
-		@media screen and (max-width: 991px) {
-			transform: translate(-50%, -50%);
-			left: 50%;
-			top: 50%;
-		}
+	// 	@media screen and (max-width: 991px) {
+	// 		transform: translate(-50%, -50%);
+	// 		left: 50%;
+	// 		top: 50%;
+	// 	}
 
-	}
+	// }
 
 	@media screen and (max-width:570px) {
 		padding: 8px 0;

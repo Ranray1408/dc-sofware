@@ -33,6 +33,9 @@ class WP_Rock_Blocks {
         'block-news-slider' => array(
             'title'      => 'Block - News slider',
         ),
+        'block-contact-us' => array(
+            'title'      => 'Block - Contact us',
+        ),
     );
 
     /**

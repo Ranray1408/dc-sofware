@@ -10,6 +10,7 @@ $proget = get_field_value($fields, 'proget');
 
 ?>
 <section class="block-products" id="block-products">
+	<?php echo get_template_part('src/template-parts/glow-sphere', null, ['glow_number' => 'glow-4']); ?>
 	<div class="container">
 		<div class="block-products__inner">
 			<?php

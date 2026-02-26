@@ -1,8 +1,17 @@
 .block-products {
 	padding: 60px 0;
+	position: relative;
 
 	@media screen and (max-width: 991px) {
 		padding: 30px 0;
+	}
+
+	.glow-4 {
+		position: absolute;
+		max-width: 100%;
+		top: 50%;
+		left: 0;
+		transform: translateY(-50%);
 	}
 
 	&__title {

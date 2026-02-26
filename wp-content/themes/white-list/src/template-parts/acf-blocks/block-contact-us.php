@@ -13,6 +13,7 @@ $socials = get_field_value($fields, 'socials');
 ?>
 <section class="contact-us">
 	<?php
+	echo get_template_part('src/template-parts/glow-sphere', null, ['glow_number' => 'glow-2-mob']);
 	echo get_template_part('src/template-parts/glow-sphere', null, ['glow_number' => 'glow-2']);
 	echo get_template_part('src/template-parts/glow-sphere', null, ['glow_number' => 'glow-3']);
 	?>

@@ -1,5 +1,5 @@
 import { FormValidator } from "./components/FormValidator";
-import { clientSlider, newsSlider, newsSliderv2 } from "./components/sliders";
+import { clientSlider, demosSlider, newsSlider, newsSliderv2 } from "./components/sliders";
 import { primaryMenu } from "./utils/helpers";
 import Popup from "./utils/popup-window";
 
@@ -19,6 +19,7 @@ const onLoad = () => {
 	clientSlider();
 	newsSlider();
 	newsSliderv2();
+	demosSlider();
 };
 
 window.document.addEventListener('DOMContentLoaded', onLoad);

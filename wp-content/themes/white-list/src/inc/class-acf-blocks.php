@@ -45,6 +45,9 @@ class WP_Rock_Blocks {
         'block-news-slider-v2' => array(
             'title'      => 'Block - News slider v2',
         ),
+        'block-demos' => array(
+            'title'      => 'Block - Demos',
+        ),
     );
 
     /**

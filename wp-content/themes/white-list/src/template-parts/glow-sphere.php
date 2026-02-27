@@ -59,7 +59,19 @@ $glow_map = [
 			<feGaussianBlur stdDeviation="167" result="effect1_foregroundBlur_100335_2593"/>
 			</filter>
 			</defs>
-		</svg>'
+		</svg>',
+	'glow-5' => '<svg class="glow-5" width="1776" height="1412" viewBox="0 0 1776 1412" fill="none" xmlns="http://www.w3.org/2000/svg">
+		<g opacity="0.5" filter="url(#filter0_f_100529_941)">
+		<ellipse cx="1029.27" cy="705.978" rx="695.624" ry="371.285" transform="rotate(2.18494 1029.27 705.978)" fill="#A354A2"/>
+		</g>
+		<defs>
+		<filter id="filter0_f_100529_941" x="0" y="0" width="2058.53" height="1411.96" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+		<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+		<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+		<feGaussianBlur stdDeviation="167" result="effect1_foregroundBlur_100529_941"/>
+		</filter>
+		</defs>
+	</svg>'
 ];
 
 $glow_number = isset($args['glow_number']) ? $args['glow_number'] : '';
@@ -79,6 +91,9 @@ switch ($glow_number) {
 		echo $glow_map[$glow_number];
 		break;
 	case 'glow-4':
+		echo $glow_map[$glow_number];
+		break;
+	case 'glow-5':
 		echo $glow_map[$glow_number];
 		break;
 	default:

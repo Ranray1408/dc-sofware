@@ -1,6 +1,12 @@
 .news-slider-v2 {
+	position: relative;
 	padding: 64px 0;
-	overflow: hidden;
+
+	.glow-5 {
+		position: absolute;
+		bottom: -60%;
+		right: 0;
+	}
 
 	@media screen and (max-width: 991px) {
 		padding: 32px 0;

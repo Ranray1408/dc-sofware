@@ -13,6 +13,7 @@ $link_url = get_field_value($link, 'url');
 $link_title = get_field_value($link, 'title');
 ?>
 <div class="news-slider-v2">
+	<?php echo get_template_part('src/template-parts/glow-sphere', null, ['glow_number' => 'glow-5']); ?>
 	<div class="container">
 		<div class="news-slider-v2__inner">
 			<?php

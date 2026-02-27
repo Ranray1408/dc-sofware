@@ -42,6 +42,9 @@ class WP_Rock_Blocks {
         'block-product-hero' => array(
             'title'      => 'Block - Product hero',
         ),
+        'block-news-slider-v2' => array(
+            'title'      => 'Block - News slider v2',
+        ),
     );
 
     /**

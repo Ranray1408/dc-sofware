@@ -43,3 +43,24 @@ export const newsSlider = () => {
 		}
 	});
 }
+export const newsSliderv2 = () => {
+	new Swiper('.js-news-slider-v2', {
+		modules: [ Navigation ],
+		slidesPerView: 1.1,
+		spaceBetween: 16,
+		navigation: {
+			nextEl: '.news-v2-swiper-button-next',
+			prevEl: '.news-v2-swiper-button-prev',
+		},
+		breakpoints: {
+			1200: {
+				spaceBetween: 24,
+				slidesPerView: 3,
+			},
+			430: {
+				spaceBetween: 16,
+				slidesPerView: 2.2,
+			},
+		}
+	});
+}

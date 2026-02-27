@@ -48,6 +48,9 @@ class WP_Rock_Blocks {
         'block-demos' => array(
             'title'      => 'Block - Demos',
         ),
+        'block-mirror' => array(
+            'title'      => 'Block - Mirror',
+        ),
     );
 
     /**

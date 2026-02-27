@@ -92,5 +92,9 @@
 		align-items: center;
 		justify-content: center;
 		margin: 24px auto 0;
+
+		@media screen and (max-width: 1470px) {
+			display: flex;
+		}
 	}
 }

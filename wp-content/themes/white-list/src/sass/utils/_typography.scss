@@ -39,6 +39,7 @@ h1 {
 }
 
 h2 {
+	font-weight: 700;
 	font-size: 48px;
 
 	@media screen and (max-width: 1570px) {
@@ -61,7 +62,7 @@ h2 {
 h3 {
 	font-size: 32px;
 
-	@media screen and (max-width: 1200px) {
+	@media screen and (max-width: 1570px) {
 		font-size: 26px;
 	}
 

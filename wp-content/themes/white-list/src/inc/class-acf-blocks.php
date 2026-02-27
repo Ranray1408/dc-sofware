@@ -39,6 +39,9 @@ class WP_Rock_Blocks {
         'block-content' => array(
             'title'      => 'Block - Content',
         ),
+        'block-product-hero' => array(
+            'title'      => 'Block - Product hero',
+        ),
     );
 
     /**

@@ -22,7 +22,7 @@
 	&__slide {
 		display: flex;
 		flex-direction: column;
-		padding: 24px 16px;
+		padding: 24px 14px;
 		border-radius: 16px;
 		min-height: 494px;
 		border: 1px solid transparent;
@@ -59,8 +59,8 @@
 
 	&__slide-content {
 		p {
-			font-family: var(--primary-font);
-			font-size: 14px;
+			font-family: var(--second-font);
+			font-size: 16px;
 			font-weight: 400;
 			line-height: 1.4;
 			margin-bottom: 24px;
@@ -68,8 +68,8 @@
 
 		ul {
 			padding-left: 30px;
-			font-family: var(--primary-font);
-			font-size: 14px;
+			font-family: var(--second-font);
+			font-size: 16px;
 			font-weight: 400;
 			line-height: 1.4;
 			margin-bottom: 24px;

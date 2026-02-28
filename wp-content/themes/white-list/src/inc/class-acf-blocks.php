@@ -51,6 +51,9 @@ class WP_Rock_Blocks {
         'block-mirror' => array(
             'title'      => 'Block - Mirror',
         ),
+        'block-slider-blocks' => array(
+            'title'      => 'Block - Slider blocks',
+        ),
     );
 
     /**

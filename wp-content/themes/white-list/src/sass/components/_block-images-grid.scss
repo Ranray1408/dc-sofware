@@ -1,0 +1,37 @@
+.images-grid {
+	padding: 48px 0;
+
+	@media screen and (max-width: 670px) {
+		padding: 16px 0;
+	}
+
+	&__inner {
+		display: grid;
+		grid-template-columns: repeat(7, 1fr);
+		gap: 36px 64px;
+
+		@media screen and (max-width: 1470px) {
+			grid-template-columns: repeat(6, 1fr);
+		}
+
+		@media screen and (max-width: 1140px) {
+			grid-template-columns: repeat(4, 1fr);
+		}
+
+		@media screen and (max-width: 991px) {
+			grid-template-columns: repeat(3, 1fr);
+		}
+
+		@media screen and (max-width: 570px) {
+			grid-template-columns: repeat(2, 1fr);
+			gap: 30px;
+		}
+	}
+
+	&__img {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+}

@@ -54,6 +54,9 @@ class WP_Rock_Blocks {
         'block-slider-blocks' => array(
             'title'      => 'Block - Slider blocks',
         ),
+        'block-images-grid' => array(
+            'title'      => 'Block - Images grid',
+        ),
     );
 
     /**

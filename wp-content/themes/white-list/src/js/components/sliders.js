@@ -133,7 +133,7 @@ export const fadeSlider = () => {
 		autoHeight: true,
 	});
 
-	if (window.innerWidth  < 991) {
+	if (window.innerWidth < 991) {
 		const swiperBtns = new Swiper('.js-fade-slider-btns', {
 			slidesPerView: 'auto',
 			spaceBetween: 8,
@@ -146,5 +146,35 @@ export const fadeSlider = () => {
 			const targetIndex = parseInt(btn.getAttribute('data-slide'), 10);
 			swiper.slideTo(targetIndex);
 		});
+	});
+}
+
+
+export const rewardsSlider = () => {
+	new Swiper('.js-rewards-slider', {
+		modules: [Navigation],
+		slidesPerView: 1.3,
+		spaceBetween: 16,
+		centeredSlides: true,
+		navigation: {
+			nextEl: '.rewards-swiper-button-next',
+			prevEl: '.rewards-swiper-button-prev',
+		},
+		breakpoints: {
+			1370: {
+				spaceBetween: 24,
+				slidesPerView: 4.5,
+			},
+			1270: {
+				spaceBetween: 16,
+				slidesPerView: 3,
+			},
+			991: {
+				slidesPerView: 2.5,
+			},
+			768: {
+				slidesPerView: 1.5,
+			},
+		}
 	});
 }

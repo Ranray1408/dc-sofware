@@ -63,6 +63,9 @@ class WP_Rock_Blocks {
         'block-text-grid' => array(
             'title'      => 'Block - Text grid',
         ),
+        'block-rewards-slider' => array(
+            'title'      => 'Block - Rewards slider',
+        ),
     );
 
     /**

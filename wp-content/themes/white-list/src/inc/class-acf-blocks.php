@@ -60,6 +60,9 @@ class WP_Rock_Blocks {
         'block-fade-slider' => array(
             'title'      => 'Block - Fade slider',
         ),
+        'block-text-grid' => array(
+            'title'      => 'Block - Text grid',
+        ),
     );
 
     /**

@@ -1,0 +1,90 @@
+.text-grid {
+	padding: 48px 0;
+
+	@media screen and (max-width: 670px) {
+		padding: 16px 0;
+	}
+
+	&__title {
+		text-align: center;
+		margin-bottom: 43px;
+
+		@media screen and (max-width: 670px) {
+			margin-bottom: 16px;
+		}
+	}
+
+	&__wrapper {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr 1fr;
+		gap: 43px;
+
+		@media screen and (max-width: 1370px) {
+			gap: 30px;
+		}
+
+		@media screen and (max-width: 991px) {
+			grid-template-columns: 1fr 1fr;
+		}
+
+		@media screen and (max-width: 670px) {
+			gap: 16px;
+		}
+	}
+
+	&__block {
+		padding: 24px;
+		display: flex;
+		flex-direction: column;
+		gap: 32px;
+
+		@media screen and (max-width: 1140px) {
+			padding: 16px;
+		}
+
+		@media screen and (max-width: 670px) {
+			gap: 16px;
+		}
+
+		@media screen and (max-width: 470px) {
+			padding: 10px;
+		}
+	}
+
+	&__big-text {
+		font-family: var(--primary-font);
+		font-size: 64px;
+		font-weight: 800;
+		line-height: 1;
+		color: var(--color-accent);
+
+		@media screen and (max-width: 1370px) {
+			font-size: 56px;
+		}
+
+		@media screen and (max-width: 1140px) {
+			font-size: 48px;
+		}
+	}
+
+	&__text {
+		font-family: var(--primary-font);
+		font-size: 20px;
+		font-weight: 800;
+		line-height: 1;
+		color: var(--menu-color1);
+
+		@media screen and (max-width: 1370px) {
+			font-size: 18px;
+		}
+
+		@media screen and (max-width: 1140px) {
+			font-size: 16px;
+			font-weight: 500;
+		}
+
+		@media screen and (max-width: 670px) {
+			font-size: 14px;
+		}
+	}
+}

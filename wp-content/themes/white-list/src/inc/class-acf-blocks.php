@@ -57,6 +57,9 @@ class WP_Rock_Blocks {
         'block-images-grid' => array(
             'title'      => 'Block - Images grid',
         ),
+        'block-fade-slider' => array(
+            'title'      => 'Block - Fade slider',
+        ),
     );
 
     /**

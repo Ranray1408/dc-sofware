@@ -50,8 +50,8 @@ $svg_arrow = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns=
 				echo '</div>';
 
 				echo '<div class="slider-blocks__navigation-wrapper">
-						<div class="demo-swiper-button-prev slider-button-prev"></div>
-						<div class="demo-swiper-button-next slider-button-next"></div>
+						<div class="blocks-swiper-button-prev slider-button-prev"></div>
+						<div class="blocks-swiper-button-next slider-button-next"></div>
 					</div>';
 
 				echo '</div>';

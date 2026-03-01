@@ -1,12 +1,13 @@
 // import Swiper JS
 import Swiper from 'swiper';
-import { Navigation, Pagination } from 'swiper/modules'
+import { EffectFade, Navigation, Pagination } from 'swiper/modules'
 // import Swiper styles
 import 'swiper/css';
+import 'swiper/css/effect-fade';
 
 export const clientSlider = () => {
 	new Swiper('.js-client-slider', {
-		modules: [ Navigation ],
+		modules: [Navigation],
 		slidesPerView: 3.5,
 		spaceBetween: 16,
 		// If we need pagination
@@ -28,7 +29,7 @@ export const clientSlider = () => {
 
 export const newsSlider = () => {
 	new Swiper('.js-news-slider', {
-		modules: [ Navigation ],
+		modules: [Navigation],
 		slidesPerView: 2.5,
 		spaceBetween: 16,
 		navigation: {
@@ -45,7 +46,7 @@ export const newsSlider = () => {
 }
 export const newsSliderv2 = () => {
 	new Swiper('.js-news-slider-v2', {
-		modules: [ Navigation ],
+		modules: [Navigation],
 		slidesPerView: 1.1,
 		spaceBetween: 16,
 		navigation: {
@@ -67,7 +68,7 @@ export const newsSliderv2 = () => {
 
 export const demosSlider = () => {
 	new Swiper('.js-demo-slider', {
-		modules: [ Navigation ],
+		modules: [Navigation],
 		slidesPerView: 1.3,
 		spaceBetween: 16,
 		navigation: {
@@ -95,12 +96,12 @@ export const demosSlider = () => {
 
 export const blocksSlider = () => {
 	new Swiper('.js-blocks-slider', {
-		modules: [ Navigation ],
+		modules: [Navigation],
 		slidesPerView: 1.3,
 		spaceBetween: 16,
 		navigation: {
-			nextEl: '.demo-swiper-button-next',
-			prevEl: '.demo-swiper-button-prev',
+			nextEl: '.blocks-swiper-button-next',
+			prevEl: '.blocks-swiper-button-prev',
 		},
 		breakpoints: {
 			1370: {
@@ -118,5 +119,32 @@ export const blocksSlider = () => {
 				slidesPerView: 1.5,
 			},
 		}
+	});
+}
+
+export const fadeSlider = () => {
+	const swiper = new Swiper('.js-fade-slider', {
+		modules: [EffectFade],
+		effect: 'fade',
+		fadeEffect: {
+			crossFade: true
+		},
+		speed: 1000,
+		autoHeight: true,
+	});
+
+	if (window.innerWidth  < 991) {
+		const swiperBtns = new Swiper('.js-fade-slider-btns', {
+			slidesPerView: 'auto',
+			spaceBetween: 8,
+		});
+	}
+
+	const buttons = document.querySelectorAll('.js-fade-slider-button');
+	buttons.forEach(btn => {
+		btn.addEventListener('click', () => {
+			const targetIndex = parseInt(btn.getAttribute('data-slide'), 10);
+			swiper.slideTo(targetIndex);
+		});
 	});
 }

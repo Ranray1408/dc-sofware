@@ -6,6 +6,11 @@ $fields = get_fields();
 $title = get_field_value($fields, 'title');
 $blocks = get_field_value($fields, 'blocks');
 
+$is_slider = get_field_value($fields, 'is_slider');
+
+$is_slider_class = $is_slider ? 'js-blocks-slider' : 'blocks-grid';
+$buttons_class = $is_slider ? '' : 'no-slider';
+
 $svg_arrow = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M17 7L7 17M17 7H8M17 7V16" stroke="#CCDBF3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>';
@@ -18,7 +23,7 @@ $svg_arrow = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns=
 				echo '<h2 class="slider-blocks__title">' . $title . '</h2>';
 			}
 			if (!empty($blocks)) {
-				echo '<div class="slider-blocks__slider js-blocks-slider swiper swiper-same-height">';
+				echo '<div class="slider-blocks__slider ' . $is_slider_class . ' swiper swiper-same-height">';
 
 				echo '<div class="swiper-wrapper">';
 
@@ -49,7 +54,7 @@ $svg_arrow = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns=
 
 				echo '</div>';
 
-				echo '<div class="slider-blocks__navigation-wrapper">
+				echo '<div class="slider-blocks__navigation-wrapper ' . $buttons_class . '">
 						<div class="blocks-swiper-button-prev slider-button-prev"></div>
 						<div class="blocks-swiper-button-next slider-button-next"></div>
 					</div>';

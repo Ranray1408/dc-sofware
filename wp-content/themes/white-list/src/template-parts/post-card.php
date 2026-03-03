@@ -9,9 +9,10 @@ $thumb = get_the_post_thumbnail_url($post_id);
 $exerpt = get_the_excerpt($post_id);
 $date = get_the_date('M j, Y', $post_id);
 
+$link_url = get_the_permalink($post_id);
 ?>
 
-<div class="post-card">
+<a href="<?php echo $link_url; ?>" class="post-card">
 	<?php
 	if (!empty($thumb)) {
 		echo '<figure class="post-card__img">
@@ -26,4 +27,4 @@ $date = get_the_date('M j, Y', $post_id);
 	echo '<p class="post-card__date">'.$date.'</p>';
 	?>
 
-</div>
+</a>

@@ -5,9 +5,13 @@
 $fields = get_fields();
 $title = get_field_value($fields, 'title');
 $demos = get_field_value($fields, 'demos');
+$is_slider = get_field_value($fields, 'is_slider');
 
+$is_slider_class = $is_slider ? 'js-demo-slider' : 'demo-grid';
+$buttons_class = $is_slider ? '' : 'no-slider';
 ?>
 <section class="block-demo" id="block-demo">
+	<?php echo get_template_part('src/template-parts/glow-sphere', null, ['glow_number' => 'glow-5']); ?>
 	<div class="container">
 		<div class="block-demo__inner">
 			<?php
@@ -15,13 +19,13 @@ $demos = get_field_value($fields, 'demos');
 				echo '<h2 class="block-demo__title">' . $title . '</h2>';
 			}
 			if (!empty($demos)) {
-				echo '<div class="block-demo__slider js-demo-slider swiper swiper-same-height">';
+				echo '<div class="block-demo__slider ' . $is_slider_class . ' swiper swiper-same-height">';
 
 				echo '<div class="swiper-wrapper">';
 
 				foreach ($demos as $demo) {
 
-					echo '<div class="swiper-slide block-demo__slide '.$demo['style'].'">';
+					echo '<div class="swiper-slide block-demo__slide ' . $demo['style'] . '">';
 
 					if (!empty($demo['title'])) {
 						echo '<h3 class="block-demo__slide-title">' . $demo['title'] . '</h3>';
@@ -45,7 +49,7 @@ $demos = get_field_value($fields, 'demos');
 
 				echo '</div>';
 
-				echo '<div class="block-demo__navigation-wrapper">
+				echo '<div class="block-demo__navigation-wrapper ' . $buttons_class . '">
 						<div class="demo-swiper-button-prev slider-button-prev"></div>
 						<div class="demo-swiper-button-next slider-button-next"></div>
 					</div>';

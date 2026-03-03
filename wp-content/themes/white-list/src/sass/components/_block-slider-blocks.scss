@@ -17,6 +17,29 @@
 	&__slider {
 		display: flex;
 		flex-direction: column;
+
+		&.blocks-grid {
+			.swiper-wrapper {
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				gap: 24px;
+
+				@media screen and (max-width: 1370px) {
+					grid-template-columns: repeat(3, 1fr);
+				}
+
+				@media screen and (max-width: 1140px) {
+					grid-template-columns: repeat(2, 1fr);
+				}
+
+				@media screen and (max-width: 670px) {
+					display: flex;
+					flex-direction: column;
+					max-width: 500px;
+					margin: 0 auto;
+				}
+			}
+		}
 	}
 
 	&__slide {

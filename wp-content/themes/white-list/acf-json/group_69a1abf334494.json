@@ -3,6 +3,27 @@
     "title": "Block - Demo",
     "fields": [
         {
+            "key": "field_69a69686c3572",
+            "label": "Is slider",
+            "name": "is_slider",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "translations": "copy_once",
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
             "key": "field_69a1abf494e05",
             "label": "Title",
             "name": "title",
@@ -158,5 +179,5 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1772206305
+    "modified": 1772527381
 }

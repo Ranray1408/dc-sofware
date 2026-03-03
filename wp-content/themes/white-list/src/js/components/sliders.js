@@ -155,7 +155,6 @@ export const rewardsSlider = () => {
 		modules: [Navigation],
 		slidesPerView: 1.3,
 		spaceBetween: 16,
-		centeredSlides: true,
 		navigation: {
 			nextEl: '.rewards-swiper-button-next',
 			prevEl: '.rewards-swiper-button-prev',

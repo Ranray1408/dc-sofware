@@ -1,6 +1,6 @@
 import { FormValidator } from "./components/FormValidator";
 import { blocksSlider, clientSlider, demosSlider, fadeSlider, newsSlider, newsSliderv2, rewardsSlider } from "./components/sliders";
-import { primaryMenu } from "./utils/helpers";
+import { debounce, primaryMenu } from "./utils/helpers";
 import Popup from "./utils/popup-window";
 
 // Styles entry
@@ -15,6 +15,10 @@ const onLoad = () => {
 	primaryMenu();
 
 	new FormValidator('.wpcf7');
+
+	window.addEventListener('resize', debounce(() => {
+		primaryMenu();
+	},300))
 
 	clientSlider();
 	newsSlider();

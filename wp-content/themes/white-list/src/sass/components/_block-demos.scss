@@ -63,22 +63,22 @@
 		border: 1px solid transparent;
 
 		&.style-1 {
-			background-color: var(--demo-bg);
+			background-color: var(--color-bg-demo);
 		}
 
 		&.style-2 {
-			background-color: var(--color-accent);
+			background-color: var(--color-accent-primary);
 
-			.block-demo__slide-link {
+					.block-demo__slide-link {
 				@include hover-support {
-					background-color: var(--demo-bg);
+					background-color: var(--color-bg-demo);
 				}
 			}
 		}
 
 		&.style-3 {
-			border: 1px solid var(--form-border-bg);
-			background-color: var(--demo-bg-style-3);
+			border: 1px solid var(--color-border-form);
+			background-color: var(--color-bg-demo-overlay);
 			backdrop-filter: blur(30px);
 		}
 

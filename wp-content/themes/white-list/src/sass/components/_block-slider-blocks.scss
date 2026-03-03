@@ -48,7 +48,7 @@
 		padding: 16px;
 		border-radius: 16px;
 		border-radius: 16px;
-		background-color: var(--demo-bg);
+		background-color: var(--color-bg-demo);
 	}
 
 	&__slide-title {
@@ -100,7 +100,7 @@
 		margin-right: auto;
 
 		@include hover-support {
-			background-color: var(--color-accent);
+			background-color: var(--color-accent-primary);
 		}
 	}
 

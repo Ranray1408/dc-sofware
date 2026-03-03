@@ -46,9 +46,10 @@ $close_svg = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns=
 </defs>
 </svg>';
 ?>
-
-<header class="header js-toggle-menu-elem">
+<div class="glow-container">
 	<?php echo get_template_part('src/template-parts/glow-sphere', null, ['glow_number' => 'glow-1']); ?>
+</div>
+<header class="header js-toggle-menu-elem">
 	<div class="container">
 		<div class="header__inner js-container">
 			<?php

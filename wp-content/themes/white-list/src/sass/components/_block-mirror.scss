@@ -97,7 +97,7 @@
 		font-size: 16px;
 		font-weight: 600;
 		line-height: 1.25;
-		color: var(--doc-link-color);
+		color: var(--color-link-secondary);
 		padding: 16px 24px;
 		margin-right: auto;
 		border-radius: 8px;
@@ -109,7 +109,7 @@
 
 
 		@include hover-support {
-			background-color: var(--color-accent);
+			background-color: var(--color-accent-primary);
 		}
 	}
 }

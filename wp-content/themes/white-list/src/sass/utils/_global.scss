@@ -1,32 +1,32 @@
 :root {
     --primary-font: 'Roboto Slab', serif;
     --second-font: 'Fira Sans', sans-serif;
-    --theme-body-color: #101010;
-    --color-accent: #6b74c7;
-    --color-second-accent: #0e1025;
 
-    --menu-color: rgba(28, 33, 74, 0.5);
-    --menu-color-solid: rgba(28, 33, 74);
-    --menu-color1: #dcdcdc;
+    --color-bg-base: #101010;
 
-    --button-text-color-hover: #fff;
-    --text-color: #f2f2f2;
-    --no-active-menu-bg: #2F2F2F;
+    --color-accent-primary: #6b74c7;
+    --color-accent-secondary: #0e1025;
 
-    --form-tranparent-bg: rgba(255, 255, 255, 0.1);
-    --form-border-bg: rgba(255, 255, 255, 0.3);
-    --form-shadow-color: rgba(0, 0, 0, 0.25);
-    --form-mobile-bg: rgba(0, 0, 0, 0.1);
+    --color-surface-glass: rgba(28, 33, 74, 0.5);
+    --color-surface-solid: rgba(28, 33, 74);
+    --color-neutral-soft: #dcdcdc;
 
+    --color-text-on-accent: #fff;
+    --color-text-primary: #f2f2f2;
+    --color-surface-muted: #2F2F2F;
 
-    --decor-color1: #d9d9d9;
-    --doc-link-color: #ccdbf3;
+    --color-surface-form-glass: rgba(255, 255, 255, 0.1);
+    --color-border-form: rgba(255, 255, 255, 0.3);
+    --shadow-soft: rgba(0, 0, 0, 0.25);
+    --color-surface-form-mobile: rgba(0, 0, 0, 0.1);
 
-    --footer-bg: #070812;
+    --color-border-decor: #d9d9d9;
+    --color-link-secondary: #ccdbf3;
 
+    --color-bg-footer: #070812;
 
-    --demo-bg: #0e1926;
-    --demo-bg-style-3: rgba(16, 16, 16, 0.2);
+    --color-bg-demo: #0e1926;
+    --color-bg-demo-overlay: rgba(16, 16, 16, 0.2);
 }
 
 body {
@@ -34,8 +34,8 @@ body {
     margin: 0;
     font-size: 16px;
     font-family: var(--primary-font);
-    color: var(--text-color);
-    background-color: var(--theme-body-color);
+    color: var(--color-text-primary);
+    background-color: var(--color-bg-base);
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -61,7 +61,7 @@ svg {
 a {
 
     @include hover-support {
-        color: var(--button-color);
+        color: var(--color-accent-primary);
     }
 }
 
@@ -180,11 +180,11 @@ img {
     font-size: 16px;
     font-weight: 600;
     line-height: 1.25;
-    background-color: var(--color-accent);
-    border: 1px solid var(--color-accent);
+    background-color: var(--color-accent-primary);
+    border: 1px solid var(--color-accent-primary);
 
     @include hover-support {
-        background-color: var(--color-second-accent);
+        background-color: var(--color-accent-secondary);
     }
 }
 
@@ -192,13 +192,13 @@ img {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background-color: var(--color-second-accent);
+    background-color: var(--color-accent-secondary);
     border-radius: 8px;
     padding: 8px;
-    border: 1px solid var(--color-second-accent);
+    border: 1px solid var(--color-accent-secondary);
 
     @include hover-support {
-        background-color: var(--color-accent);
+        background-color: var(--color-accent-primary);
     }
 }
 
@@ -207,13 +207,13 @@ img {
     font-size: 24px;
     font-weight: 600;
     line-height: 1;
-    color: var(--text-color);
+    color: var(--color-text-primary);
     padding: 24px;
     border-radius: 8px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border: solid 1px var(--text-color);
+    border: solid 1px var(--color-text-primary);
     gap: 8px;
 
     @media screen and (max-width: 991px) {
@@ -241,7 +241,7 @@ img {
     }
 
     @include hover-support {
-        background-color: var(--color-accent);
+        background-color: var(--color-accent-primary);
     }
 }
 
@@ -279,9 +279,9 @@ input[type="text"] {
     font-family: var(--primary-font);
     font-size: 16px;
     line-height: 1.4;
-    color: var(--menu-color1);
-    background-color: var(--theme-body-color);
-    border: 1px solid var(--theme-body-color);
+    color: var(--color-neutral-soft);
+    background-color: var(--color-bg-base);
+    border: 1px solid var(--color-bg-base);
     transition: 0.3s border-color ease-in-out;
 
     @media screen and (max-width: 768px) {
@@ -293,7 +293,7 @@ input[type="text"] {
     }
 
     @include hover-support {
-        border: 1px solid var(--color-accent);
+        border: 1px solid var(--color-accent-primary);
     }
 
     &:focus {
@@ -314,8 +314,8 @@ input[type="text"] {
     font-family: var(--primary-font);
     font-size: 16px;
     line-height: 1.4;
-    color: var(--menu-color1);
-    background-color: var(--theme-body-color);
+    color: var(--color-neutral-soft);
+    background-color: var(--color-bg-base);
     appearance: none;
     border: none;
 }
@@ -368,7 +368,7 @@ input[type="text"] {
         font-size: 24px;
         font-weight: 600;
         line-height: 1;
-        color: var(--text-color);
+        color: var(--color-text-primary);
         background-color: transparent;
 
         @media screen and (max-width: 1370px) {
@@ -407,7 +407,7 @@ input[type="text"] {
     justify-content: center;
     align-items: center;
     border-radius: 8px;
-    background-color: var(--color-second-accent);
+    background-color: var(--color-accent-secondary);
 }
 
 /* Hide checkbox but KEEP it clickable via label */
@@ -502,13 +502,13 @@ input[type="text"] {
         width: 8px;
         height: 8px;
         border-radius: 50%;
-        background-color: var(--menu-color1);
+        background-color: var(--color-neutral-soft);
         transition: 0.3s width ease-in-out;
 
         &.swiper-pagination-bullet-active {
             width: 32px;
             border-radius: 50px;
-            background-color: var(--color-accent);
+            background-color: var(--color-accent-primary);
         }
     }
 }
@@ -528,7 +528,7 @@ input[type="text"] {
     border-radius: 16px;
 
     @include hover-support {
-        background-color: var(--color-accent);
+        background-color: var(--color-accent-primary);
     }
 }
 
@@ -559,7 +559,7 @@ input[type="text"] {
             font-size: 24px;
             font-weight: 600;
             line-height: 1;
-            color: var(--text-color);
+            color: var(--color-text-primary);
             transition: 0.3s background-color ease-in-out;
             cursor: pointer;
             width: 72px;
@@ -570,11 +570,11 @@ input[type="text"] {
             border-radius: 16px;
 
             @include hover-support {
-                background-color: var(--color-accent);
+                background-color: var(--color-accent-primary);
             }
 
             &.current {
-                background-color: var(--color-accent);
+                background-color: var(--color-accent-primary);
             }
         }
     }

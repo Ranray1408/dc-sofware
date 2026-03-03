@@ -64,7 +64,7 @@
 		font-family: var(--second-font);
 		font-size: 16px;
 		line-height: 1.4;
-		color: var(--text-color);
+		color: var(--color-text-primary);
 
 		@media screen and (max-width: 768px) {
 			display: none;
@@ -77,7 +77,7 @@
 		font-size: 20px;
 		font-weight: 500;
 		line-height: 1.2;
-		color: var(--text-color);
+		color: var(--color-text-primary);
 		margin-top: auto;
 
 		@media screen and (max-width: 768px) {
@@ -96,7 +96,7 @@
 			background-color: transparent;
 			transition: 0.3s text-shadow ease-in-out;
 
-			text-shadow: 0 0 20px var(--color-accent);
+			text-shadow: 0 0 20px var(--color-accent-primary);
 		}
 	}
 }

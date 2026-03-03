@@ -1,7 +1,7 @@
 .footer {
 	margin-top: auto;
 	padding: 64px 0;
-	background-color: var(--footer-bg);
+	background-color: var(--color-bg-footer);
 
 	@media screen and (max-width: 1370px) {
 		padding: 32px 0;
@@ -50,7 +50,7 @@
 		font-family: var(--primary-font);
 		font-size: 16px;
 		line-height: 1.4;
-		color: var(--text-color);
+		color: var(--color-text-primary);
 		font-weight: 400;
 	}
 
@@ -74,7 +74,7 @@
 		font-family: var(--primary-font);
 		font-size: 16px;
 		line-height: 1.4;
-		color: var(--text-color);
+		color: var(--color-text-primary);
 		font-weight: 400;
 	}
 
@@ -93,11 +93,11 @@
 		justify-content: center;
 		align-items: center;
 		border-radius: 16px;
-		background-color: var(--color-second-accent);
+		background-color: var(--color-accent-secondary);
 		transition: 0.3s background-color ease-in-out;
 
 		@include hover-support {
-			background-color: var(--color-accent);
+			background-color: var(--color-accent-primary);
 		}
 	}
 
@@ -114,7 +114,7 @@
 			padding: 14px 16px 14px 0;
 
 			@include hover-support {
-				color: var(--color-accent);
+				color: var(--color-accent-primary);
 			}
 		}
 	}
@@ -182,10 +182,10 @@
 		}
 
 		@include hover-support {
-			color: var(--color-accent);
+			color: var(--color-accent-primary);
 
 			svg path {
-				stroke: var(--color-accent);
+				stroke: var(--color-accent-primary);
 			}
 		}
 	}
@@ -263,11 +263,15 @@
 			font-family: var(--second-font);
 			font-size: 16px;
 			text-decoration: underline;
-			color: var(--color-accent);
+			color: var(--color-accent-primary);
 			font-weight: 700;
 
+			a {
+				color: inherit;
+			}
+
 			@include hover-support {
-				color: var(--button-text-color-hover);
+				color: var(--color-neutral-soft);
 			}
 		}
 	}

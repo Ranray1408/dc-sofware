@@ -1,0 +1,39 @@
+.page404 {
+	padding: 90px 0 150px;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	&__container {
+		max-width: 860px;
+		width: 100%;
+		margin: 0 auto;
+	}
+
+	&__image {
+		margin-bottom: 32px;
+	}
+
+	&__content {
+		h2,h3,h4,h5,h6 {
+			margin-bottom: 32px;
+		}
+	}
+
+	&__buttons-wrapper {
+		display: flex;
+		align-items: center;
+		justify-content: space-around;
+
+		@media screen and (max-width: 570px) {
+			flex-direction: column;
+			gap: 10px;
+		}
+	}
+
+	&__home-btn,
+	&__home-link {
+		width: 100%;
+	}
+}

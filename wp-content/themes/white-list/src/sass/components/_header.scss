@@ -156,8 +156,8 @@
 
 
 				@include hover-support {
-					background-color: var(--color-accent);
-					color: var(--text-hover);
+					background-color: var(--color-accent-primary);
+					color: var(--color-text-on-accent);
 				}
 			}
 

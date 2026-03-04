@@ -1,0 +1,35 @@
+<?php
+/**
+ * Taxonomy events category
+ *
+ * @package WP-rock
+ * @since 4.4.0
+ */
+
+$labels = array(
+    'name' => __( 'Categories', 'wp-rock' ),
+    'singular_name' => __( 'Category', 'wp-rock' ),
+    'search_items' => __( 'Search Categories', 'wp-rock' ),
+    'all_items' => __( 'All Categories', 'wp-rock' ),
+    'parent_item' => __( 'Parent Category', 'wp-rock' ),
+    'parent_item_colon' => __( 'Parent Category:', 'wp-rock' ),
+    'edit_item' => __( 'Edit Category', 'wp-rock' ),
+    'update_item' => __( 'Update Category', 'wp-rock' ),
+    'add_new_item' => __( 'Add New Category', 'wp-rock' ),
+    'new_item_name' => __( 'New Category', 'wp-rock' ),
+);
+
+register_taxonomy(
+    'product_category',
+    array( 'products' ),
+    array(
+        'labels' => $labels,
+        'public' => true,
+        'hierarchical' => true,
+        'show_ui' => true,
+        'show_admin_column' => true,
+        'query_var' => true,
+        'show_in_rest' => true,
+        'rewrite'           => array( 'slug' => 'product-category' ),
+    )
+);

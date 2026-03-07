@@ -244,8 +244,8 @@
 						}
 					}
 
-			//Third level
-			>.sub-menu {
+					//Third level
+					>.sub-menu {
 						transition: 0.3s max-height ease-in-out, 0.3s padding ease-in-out;
 						height: auto;
 						max-height: 0;
@@ -288,6 +288,7 @@
 
 							&.menu-item-has-children {
 								>a {
+									pointer-events: none;
 									position: relative;
 									padding: 0 16px 16px 16px;
 									font-size: 16px;
@@ -343,14 +344,15 @@
 										overflow: hidden;
 									}
 
-								.menu-item a {
+									.menu-item a {
 										display: flex;
 										align-content: center;
 										justify-content: flex-start;
 										padding: 12px 16px;
 
-										&:hover {
+										@include hover-support {
 											background-color: var(--color-accent-primary);
+											color: var(--color-text-on-accent);
 										}
 
 										@media screen and (max-width: 1370px) {

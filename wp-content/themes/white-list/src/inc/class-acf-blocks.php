@@ -193,16 +193,6 @@ class WP_Rock_Blocks {
 
                 );
 
-                /*$style_file = THEME_DIR . '/assets/public/css/' . $id . '.css';
-                if (file_exists($style_file) && file_get_contents($style_file)) {
-                    $args['enqueue_style'] = ASSETS_CSS . $id . '.css';
-                }*/
-
-                $script_file = THEME_DIR . '/assets/public/js/js-' . $id . '.js';
-                if (file_exists($script_file) && file_get_contents($script_file)) {
-                    $args['enqueue_script'] = ASSETS_JS . 'js-' . $id . '.js';
-                }
-
                 acf_register_block_type($args);
             }
 

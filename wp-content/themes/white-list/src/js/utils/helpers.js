@@ -530,3 +530,15 @@ export const dynamicHight = (selector) => {
         wrapper.style.height = maxHeight + 'px';
     });
 }
+
+export const headerBgClass = () => {
+    const header = document.querySelector('.js-header');
+
+    if (!header) return;
+
+    if (window.scrollY > 40) {
+        header.classList.add('header-bg');
+    } else {
+        header.classList.remove('header-bg');
+    }
+}

@@ -49,7 +49,7 @@ $close_svg = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns=
 <div class="glow-container">
 	<?php echo get_template_part('src/template-parts/glow-sphere', null, ['glow_number' => 'glow-1']); ?>
 </div>
-<header class="header js-toggle-menu-elem">
+<header class="header js-header js-toggle-menu-elem">
 	<div class="container">
 		<div class="header__inner js-container">
 			<?php

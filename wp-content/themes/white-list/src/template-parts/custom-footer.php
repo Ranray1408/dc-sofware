@@ -153,7 +153,7 @@ $svg_schedule = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xml
 		<div class="footer__inner-bottom">
 			<div class="footer__developers">
 				<p>Разработка сайтов в Казахстане</p>
-				<img src="<?php echo get_template_directory_uri() . '/assets/public/img/developers.svg' ?>" alt="developers">
+				<img src="<?php echo get_template_directory_uri() . '/assets/img/developers.svg' ?>" alt="developers">
 			</div>
 
 			<?php

@@ -28,9 +28,14 @@
 	left: 0;
 	right: 0;
 	z-index: 101;
+	transition: 0.3s background-color ease;
 
 	@media screen and (max-width:570px) {
 		padding: 8px 0;
+	}
+
+	&.header-bg {
+		background-color: var(--color-surface-solid);
 	}
 
 	&.menu-opened {
@@ -380,11 +385,21 @@
 
 							}
 
-							&.opened-menu a {
-								@media screen and (max-width: 1370px) {
-									background-color: var(--color-surface-solid);
+							&.opened-menu {
+
+								.sub-menu {
+									a {
+										border: none;
+									}
+								}
+
+								> a {
+									@media screen and (max-width: 1370px) {
+										background-color: var(--color-surface-solid);
+									}
 								}
 							}
+
 
 						}
 					}

@@ -7,7 +7,7 @@ $languages = pll_the_languages([
 $current_lang = pll_current_language();
 ?>
 
-<div class="lang-select">
+<div class="lang-select" style="display: none;">
     <input type="checkbox" id="lang-toggle" class="lang-toggle">
 
     <label for="lang-toggle" class="lang-current">

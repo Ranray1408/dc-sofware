@@ -1,15 +1,22 @@
 // import Swiper JS
 import Swiper from 'swiper';
-import { EffectFade, Navigation, Pagination } from 'swiper/modules'
+import { EffectFade, Navigation, Pagination, Autoplay } from 'swiper/modules'
 // import Swiper styles
 import 'swiper/css';
 import 'swiper/css/effect-fade';
 
 export const clientSlider = () => {
 	new Swiper('.js-client-slider', {
-		modules: [Navigation],
-		slidesPerView: 3.5,
+		modules: [Navigation, Autoplay],
+		slidesPerView: 3,
 		spaceBetween: 16,
+		loop: true,
+		speed: 5000,
+		allowTouchMove: false,
+		autoplay: {
+			delay: 0,
+			disableOnInteraction: false,
+		},
 		// If we need pagination
 		pagination: {
 			el: '.swiper-pagination',
@@ -17,11 +24,11 @@ export const clientSlider = () => {
 		breakpoints: {
 			// when window width is >= 320px
 			1200: {
-				slidesPerView: 6.5,
+				slidesPerView: 6,
 				spaceBetween: 66,
 			},
 			768: {
-				slidesPerView: 4.5,
+				slidesPerView: 4,
 			},
 		}
 	});

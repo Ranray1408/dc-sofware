@@ -76,6 +76,11 @@ $svg_schedule = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xml
 				if (!empty($company_info)) {
 					echo '<p class="footer__company-info">' . $company_info . '</p>';
 				}
+				if (!empty($location)) {
+					echo '<p class="footer__contacts-location">
+								' . $location . '
+							</p>';
+				}
 				?>
 			</div>
 
@@ -139,13 +144,6 @@ $svg_schedule = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xml
 								' . $svg_phone . '
 								' . $phone_url . '
 							</a>';
-				}
-
-				if (!empty($location)) {
-					echo '<p class="footer__contacts-location">
-								' . $svg_location . '
-								' . $location . '
-							</p>';
 				}
 				?>
 			</div>

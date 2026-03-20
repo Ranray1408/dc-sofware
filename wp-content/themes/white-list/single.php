@@ -2,16 +2,20 @@
 get_header();
 ?>
 
-<main class="site-main container">
-    <?php if ( have_posts() ) : while ( have_posts() ) : the_post(); ?>
-        <article id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
-            <h1 class="entry-title"><?php the_title(); ?></h1>
-            <div class="entry-content">
-                <?php the_content(); ?>
-            </div>
-        </article>
-        <?php comments_template(); ?>
-    <?php endwhile; endif; ?>
-</main>
+
+<?php
+
+
+if ( have_posts() ) :
+    // Start the loop.
+    while ( have_posts() ) :
+        the_post();
+        add_filter( 'the_content', 'wpautop' );
+        the_content();
+    endwhile;
+endif;
+
+
+?>
 
 <?php get_footer(); ?>

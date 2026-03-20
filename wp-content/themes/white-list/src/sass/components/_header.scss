@@ -35,7 +35,12 @@
 	}
 
 	&.header-bg {
+		padding: 16px 0 0;
 		background-color: var(--color-surface-solid);
+
+		@media screen and (max-width:570px) {
+			padding: 8px 0 0;
+		}
 	}
 
 	&.menu-opened {
@@ -152,8 +157,9 @@
 				display: flex;
 				padding: 14px 16px;
 				font-size: 16px;
-				font-weight: 600;
+				font-weight: 400;
 				line-height: 1.25;
+				font-family: var(--primary-font);
 
 				@media screen and (max-width:1370px) {
 					width: 100%;
@@ -393,7 +399,7 @@
 									}
 								}
 
-								> a {
+								>a {
 									@media screen and (max-width: 1370px) {
 										background-color: var(--color-surface-solid);
 									}

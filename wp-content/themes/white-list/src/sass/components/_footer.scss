@@ -164,9 +164,9 @@
 		align-items: center;
 		gap: 11px;
 
-		@media screen and (max-width: 470px) {
-			flex-direction: column;
-		}
+		// @media screen and (max-width: 470px) {
+		// 	flex-direction: column;
+		// }
 	}
 
 	&__contacts-email,
@@ -177,9 +177,9 @@
 		gap: 11px;
 		font-weight: 600;
 
-		@media screen and (max-width: 470px) {
-			flex-direction: column;
-		}
+		// @media screen and (max-width: 470px) {
+		// 	flex-direction: column;
+		// }
 
 		@include hover-support {
 			color: var(--color-accent-primary);
@@ -195,22 +195,9 @@
 		font-size: 14px;
 		font-weight: 600;
 		line-height: 1.14;
-		padding-left: 35px;
 
-		@media screen and (max-width: 470px) {
-			padding-top: 35px;
-			padding-left: 0;
-		}
-
-		svg {
-			position: absolute;
-			top: 0;
-			left: 0;
-
-			@media screen and (max-width: 470px) {
-				left: 50%;
-				transform: translateX(-50%);
-			}
+		@media screen and (max-width: 670px) {
+			text-align: center;
 		}
 	}
 

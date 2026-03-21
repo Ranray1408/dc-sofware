@@ -16,3 +16,25 @@ require THEME_DIR . '/src/inc/enqueue-scripts.php';
 
 /* Disable WordPress Admin Bar for all users */
 add_filter('show_admin_bar', '__return_false');
+
+function dinamyc_grid_class($count_of_elements, $is_slider = false) {
+
+	if($is_slider) {
+		return '';
+	}
+
+	switch($count_of_elements) {
+		case 1:
+			return 'dynamic-grid items-1';
+			break;
+		case 2:
+			return 'dynamic-grid items-2';
+			break;
+		case 3:
+			return 'dynamic-grid items-3';
+			break;
+		case 4:
+			return 'dynamic-grid items-4';
+			break;
+	}
+}

@@ -92,6 +92,9 @@ img {
     display: block;
 }
 
+.aligncenter {
+    margin: 0 auto;
+}
 
 .viewed {
     .from-left {
@@ -281,6 +284,7 @@ textarea {
 textarea,
 input[type="number"],
 input[type="date"],
+input[type="email"],
 input[type="text"] {
     width: 100%;
     padding: 16px;
@@ -595,4 +599,73 @@ input[type="text"] {
 
 .wpcf7-not-valid {
     border: 1px solid red !important;
+}
+
+.dynamic-grid {
+    display: grid !important;
+
+    &.items-1 {
+        grid-template-columns: 1fr;
+
+        @media screen and (max-width: 670px) {
+            display: flex !important;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+    }
+
+    &.items-2 {
+        grid-template-columns: repeat(2, 1fr);
+
+        @media screen and (max-width: 1140px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media screen and (max-width: 670px) {
+            display: flex !important;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+    }
+
+    &.items-3 {
+        grid-template-columns: repeat(3, 1fr);
+
+        @media screen and (max-width: 1370px) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        @media screen and (max-width: 1140px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media screen and (max-width: 670px) {
+            display: flex !important;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+    }
+
+    &.items-4 {
+        grid-template-columns: repeat(4, 1fr);
+
+        @media screen and (max-width: 1370px) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        @media screen and (max-width: 1140px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media screen and (max-width: 670px) {
+            display: flex !important;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+    }
+
 }

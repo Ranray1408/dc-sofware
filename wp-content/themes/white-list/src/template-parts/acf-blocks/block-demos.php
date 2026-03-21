@@ -7,6 +7,8 @@ $title = get_field_value($fields, 'title');
 $demos = get_field_value($fields, 'demos');
 $is_slider = get_field_value($fields, 'is_slider');
 
+$count = !empty($demos) ? count($demos) : 0;
+
 $is_slider_class = $is_slider ? 'js-demo-slider' : 'demo-grid';
 $buttons_class = $is_slider ? '' : 'no-slider';
 ?>
@@ -21,7 +23,7 @@ $buttons_class = $is_slider ? '' : 'no-slider';
 			if (!empty($demos)) {
 				echo '<div class="block-demo__slider ' . $is_slider_class . ' swiper swiper-same-height">';
 
-				echo '<div class="swiper-wrapper">';
+				echo '<div class="swiper-wrapper ' . dinamyc_grid_class(min($count, 4), $is_slider) . '">';
 
 				foreach ($demos as $demo) {
 

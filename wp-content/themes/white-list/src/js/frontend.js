@@ -14,7 +14,8 @@ const onLoad = () => {
 
 	primaryMenu();
 
-	new FormValidator('.wpcf7');
+	new FormValidator('.contact-us .wpcf7');
+	new FormValidator('#popup-form .wpcf7');
 
 	window.addEventListener('scroll', headerBgClass);
 

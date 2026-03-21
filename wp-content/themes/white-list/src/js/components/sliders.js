@@ -74,6 +74,20 @@ export const newsSliderv2 = () => {
 }
 
 export const demosSlider = () => {
+	 const sliderEl = document.querySelector('.js-demo-slider');
+
+    if (!sliderEl) return;
+
+    const slides = sliderEl.querySelectorAll('.swiper-slide');
+    const slidesCount = slides.length;
+
+    // default config
+    let desktopSlides = 4;
+
+    if (slidesCount <= 3) {
+        desktopSlides = slidesCount;
+	}
+
 	new Swiper('.js-demo-slider', {
 		modules: [Navigation],
 		slidesPerView: 1.3,
@@ -84,19 +98,19 @@ export const demosSlider = () => {
 		},
 		breakpoints: {
 			1370: {
-				spaceBetween: 24,
-				slidesPerView: 4,
-			},
-			1270: {
-				spaceBetween: 16,
-				slidesPerView: 3,
-			},
-			991: {
-				slidesPerView: 2.5,
-			},
-			768: {
-				slidesPerView: 1.5,
-			},
+                spaceBetween: 24,
+                slidesPerView: desktopSlides,
+            },
+            1270: {
+                spaceBetween: 16,
+                slidesPerView: Math.min(desktopSlides, 3),
+            },
+            991: {
+                slidesPerView: Math.min(desktopSlides, 2.5),
+            },
+            768: {
+                slidesPerView: 1.5,
+            },
 		}
 	});
 }

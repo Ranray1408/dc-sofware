@@ -6,6 +6,8 @@
 	}
 
 	&__inner {
+		position: relative;
+    	z-index: 1;
 		display: flex;
 		align-items: center;
 		justify-content: center;
@@ -85,5 +87,9 @@
 	&__image {
 		max-width: 680px;
 		width: 100%;
+
+		&.full-image {
+			max-width: 100%;
+		}
 	}
 }

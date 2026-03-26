@@ -16,8 +16,26 @@
 	}
 
 	&__content {
-		h2,h3,h4,h5,h6 {
+
+		h2,
+		h3,
+		h4,
+		h5,
+		h6 {
 			margin-bottom: 32px;
+		}
+
+		ul {
+			padding-left: 30px;
+			font-family: var(--second-font);
+			font-size: 16px;
+			font-weight: 400;
+			line-height: 1.4;
+			margin-bottom: 24px;
+
+			li {
+				list-style-type: disc;
+			}
 		}
 	}
 

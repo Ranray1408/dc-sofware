@@ -47,6 +47,19 @@
 				margin-bottom: 16px;
 			}
 		}
+
+		ul {
+			padding-left: 30px;
+			font-family: var(--second-font);
+			font-size: 16px;
+			font-weight: 400;
+			line-height: 1.4;
+			margin-bottom: 24px;
+
+			li {
+				list-style-type: disc;
+			}
+		}
 	}
 
 	&__image {

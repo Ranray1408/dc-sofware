@@ -3,6 +3,27 @@
     "title": "Block - Hero",
     "fields": [
         {
+            "key": "field_69bfcfc921de3",
+            "label": "Full image",
+            "name": "full_image",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "translations": "copy_once",
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
             "key": "field_699a0c48c3a9e",
             "label": "Image",
             "name": "image",
@@ -123,5 +144,5 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1771703389
+    "modified": 1774178268
 }

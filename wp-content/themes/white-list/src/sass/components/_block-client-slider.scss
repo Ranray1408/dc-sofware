@@ -1,6 +1,8 @@
 .client-slider {
 	padding: 50px 0;
 	overflow: hidden;
+	position: relative;
+    z-index: 1;
 
 	@media screen and (max-width: 991px) {
 		padding: 25px 0;

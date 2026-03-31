@@ -1,5 +1,7 @@
 .product-hero {
 	padding: 62px 0;
+	position: relative;
+    z-index: 1;
 
 	@media screen and (max-width: 991px) {
 		padding: 40px 0;

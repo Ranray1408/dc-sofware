@@ -470,19 +470,31 @@ export const primaryMenu = () => {
             const subMenu = item.querySelector(':scope > .sub-menu');
             if (!subMenu) return;
 
-            const container = item.closest('.js-mobile-container');
-            if (container) {
-                const containerRect = container.getBoundingClientRect();
-
-                subMenu.style.setProperty('--menu-width', `${containerRect.width}px`);
-            }
-
             item.addEventListener('click', (e) => {
                 e.stopPropagation();
+
+                const parent = item.parentElement;
+
+                parent.querySelectorAll(':scope > .menu-item-has-children.opened-menu')
+                    .forEach(el => {
+                        if (el !== item) {
+                            el.classList.remove('opened-menu');
+                        }
+                    });
+
+                const container = document.querySelector('.js-mobile-container');
+                if (container) {
+                    const containerRect = container.getBoundingClientRect();
+                    const itemRect = item.getBoundingClientRect();
+
+                    const left = containerRect.left - itemRect.left;
+
+                    subMenu.style.setProperty('--menu-width', `${containerRect.width}px`);
+                    subMenu.style.setProperty('--menu-left-position', `${left}px`);
+                }
+
                 item.classList.toggle('opened-menu');
-
-
-            })
+            });
         });
     }
 

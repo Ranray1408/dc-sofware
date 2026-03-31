@@ -419,6 +419,9 @@
 							@media screen and (max-width: 1370px) {
 								padding: 0;
 								max-height: max-content;
+								position: absolute;
+								left: var(--menu-left-position, 0);
+								width: var(--menu-width, 100%);
 							}
 						}
 					}

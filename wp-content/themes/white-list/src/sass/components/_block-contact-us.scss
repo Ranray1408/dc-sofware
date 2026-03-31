@@ -1,6 +1,7 @@
 .contact-us {
 	position: relative;
 	padding: 48px 0;
+    z-index: 1;
 
 	@media screen and (max-width: 670px) {
 		padding: 20px 0;

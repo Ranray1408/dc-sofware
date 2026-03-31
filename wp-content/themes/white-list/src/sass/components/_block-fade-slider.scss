@@ -1,5 +1,6 @@
 .fade-slider {
 	position: relative;
+    z-index: 1;
 	padding: 48px 0;
 
 	@media screen and (max-width: 670px) {

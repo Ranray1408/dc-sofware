@@ -85,7 +85,7 @@
 			}
 		}
 
-		@include hover-support {
+		@media (hover: hover) {
 			&:after {
 				opacity: 0.6;
 			}
@@ -147,6 +147,10 @@
 
 		@media screen and (max-width: 470px) {
 			font-size: 14px;
+		}
+
+		@media screen and (max-width: 400px) {
+			padding: 10px;
 		}
 
 		@include hover-support {

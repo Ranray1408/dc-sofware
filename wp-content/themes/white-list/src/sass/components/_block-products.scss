@@ -86,18 +86,20 @@
 		}
 
 		@media (hover: hover) {
-			&:after {
-				opacity: 0.6;
-			}
+			&:hover {
+				&:after {
+					opacity: 0.6;
+				}
 
-			.block-products__product-menu {
-				max-height: unset;
-				opacity: 1;
-				margin-top: auto;
-			}
+				.block-products__product-menu {
+					max-height: unset;
+					opacity: 1;
+					margin-top: auto;
+				}
 
-			.block-products__product-text {
-				transform: translateY(-300px);
+				.block-products__product-text {
+					transform: translateY(-300px);
+				}
 			}
 		}
 	}

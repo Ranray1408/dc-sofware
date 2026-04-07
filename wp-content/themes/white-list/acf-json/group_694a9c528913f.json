@@ -46,9 +46,9 @@
             "preview_size": "medium"
         },
         {
-            "key": "field_6995eb3683a7a",
-            "label": "Phone",
-            "name": "phone",
+            "key": "field_69cd68f3421db",
+            "label": "Phone header",
+            "name": "phone_header",
             "aria-label": "",
             "type": "link",
             "instructions": "",
@@ -59,7 +59,7 @@
                 "class": "",
                 "id": ""
             },
-            "return_format": "array",
+            "return_format": "url",
             "translations": "copy_once"
         },
         {
@@ -590,5 +590,5 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1774007889
+    "modified": 1775071114
 }

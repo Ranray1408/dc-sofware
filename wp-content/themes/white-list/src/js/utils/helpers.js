@@ -455,6 +455,7 @@ export const primaryMenu = () => {
                     const itemRect = item.getBoundingClientRect();
                     subMenu.style.setProperty('--menu-width', `${containerRect.width}px`);
                     subMenu.style.setProperty('--menu-left-position', `${containerRect.left - itemRect.left}px`);
+                    subMenu.style.setProperty('--menu-top-position', `${containerRect.top + 50}px`);
                 }
 
                 item.classList.add('opened-menu');
@@ -472,26 +473,6 @@ export const primaryMenu = () => {
 
             item.addEventListener('click', (e) => {
                 e.stopPropagation();
-
-                const parent = item.parentElement;
-
-                parent.querySelectorAll(':scope > .menu-item-has-children.opened-menu')
-                    .forEach(el => {
-                        if (el !== item) {
-                            el.classList.remove('opened-menu');
-                        }
-                    });
-
-                const container = document.querySelector('.js-mobile-container');
-                if (container) {
-                    const containerRect = container.getBoundingClientRect();
-                    const itemRect = item.getBoundingClientRect();
-
-                    const left = containerRect.left - itemRect.left;
-
-                    subMenu.style.setProperty('--menu-width', `${containerRect.width}px`);
-                    subMenu.style.setProperty('--menu-left-position', `${left}px`);
-                }
 
                 item.classList.toggle('opened-menu');
             });

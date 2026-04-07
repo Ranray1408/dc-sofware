@@ -2,7 +2,7 @@
 global $global_options;
 
 $logo = get_field_value($global_options, 'logo');
-$phone = get_field_value($global_options, 'phone');
+$phone_header = get_field_value($global_options, 'phone_header');
 $whatsapp = get_field_value($global_options, 'whatsapp');
 $contact_us = get_field_value($global_options, 'contact_us');
 $login_btn = get_field_value($global_options, 'login_btn');
@@ -77,10 +77,8 @@ $close_svg = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns=
 
 			echo get_template_part('src/template-parts/lang-select');
 
-			if (!empty($phone)) {
-				$phone_title = get_field_value($phone, 'title');
-				$phone_url = get_field_value($phone, 'url');
-				echo '<a href="' . $phone_url . '" class="header__phone dark-btn-hover ' . get_popup_class($phone_url) . '">
+			if (!empty($phone_header)) {
+				echo '<a href="' . $phone_header . '" class="header__phone dark-btn-hover ' . get_popup_class($phone_header) . '">
 							' . $phone_svg . '
 						</a>';
 			}
@@ -111,10 +109,8 @@ $close_svg = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns=
 				<?php
 				echo get_template_part('src/template-parts/lang-select');
 
-				if (!empty($phone)) {
-					$phone_title = get_field_value($phone, 'title');
-					$phone_url = get_field_value($phone, 'url');
-					echo '<a href="' . $phone_url . '" class="header__phone dark-btn-hover ' . get_popup_class($phone_url) . '">
+				if (!empty($phone_header)) {
+					echo '<a href="' . $phone_header . '" class="header__phone dark-btn-hover ' . get_popup_class($phone_header) . '">
 							' . $phone_svg . '
 						</a>';
 				}

@@ -11,6 +11,23 @@ $link = get_field_value($fields, 'link');
 
 $link_url = get_field_value($link, 'url');
 $link_title = get_field_value($link, 'title');
+if (empty($news)) {
+
+    $query = new WP_Query([
+        'post_type'      => 'post',
+        'posts_per_page' => 6,
+        'post_status'    => 'publish',
+        'orderby'        => 'date',
+        'order'          => 'DESC',
+        'fields'         => 'ids',
+    ]);
+
+    if ($query->have_posts()) {
+        $news = $query->posts;
+    }
+
+    wp_reset_postdata();
+}
 ?>
 <div class="news-slider-v2">
 	<div class="container">

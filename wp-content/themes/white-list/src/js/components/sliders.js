@@ -144,28 +144,35 @@ export const blocksSlider = () => {
 }
 
 export const fadeSlider = () => {
-	const swiper = new Swiper('.js-fade-slider', {
-		modules: [EffectFade],
-		effect: 'fade',
-		fadeEffect: {
-			crossFade: true
-		},
-		speed: 1000,
-		autoHeight: true,
-	});
+	const sliders = document.querySelectorAll('.js-fade-slider');
 
-	if (window.innerWidth < 991) {
-		const swiperBtns = new Swiper('.js-fade-slider-btns', {
-			slidesPerView: 'auto',
-			spaceBetween: 8,
+	sliders.forEach(sliderEl => {
+		const swiper = new Swiper(sliderEl, {
+			modules: [EffectFade],
+			effect: 'fade',
+			fadeEffect: {
+				crossFade: true
+			},
+			speed: 1000,
+			autoHeight: true,
 		});
-	}
 
-	const buttons = document.querySelectorAll('.js-fade-slider-button');
-	buttons.forEach(btn => {
-		btn.addEventListener('click', () => {
-			const targetIndex = parseInt(btn.getAttribute('data-slide'), 10);
-			swiper.slideTo(targetIndex);
+		if (window.innerWidth < 991) {
+			const btnsContainer = sliderEl.parentElement.querySelector('.js-fade-slider-btns');
+			if (btnsContainer) {
+				new Swiper(btnsContainer, {
+					slidesPerView: 'auto',
+					spaceBetween: 8,
+				});
+			}
+		}
+
+		const buttons = sliderEl.parentElement.querySelectorAll('.js-fade-slider-button');
+		buttons.forEach(btn => {
+			btn.addEventListener('click', () => {
+				const targetIndex = parseInt(btn.getAttribute('data-slide'), 10);
+				swiper.slideTo(targetIndex);
+			});
 		});
 	});
 }

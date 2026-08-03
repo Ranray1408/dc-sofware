@@ -37,3 +37,19 @@ wp-content/themes/white-list/node_modules
 wp-content/themes/white-list/build
 /Old_site/
 .DS_Store
+
+# Free plugins installed on production — reinstall from wp.org instead of
+# tracking them here, they add ~137 MB to the repository:
+#   all-in-one-seo-pack
+#   broken-link-checker-seo
+#   google-analytics-for-wordpress (MonsterInsights)
+#   imunify-security
+#   optinmonster
+/wp-content/plugins/all-in-one-seo-pack/
+/wp-content/plugins/broken-link-checker-seo/
+/wp-content/plugins/google-analytics-for-wordpress/
+/wp-content/plugins/imunify-security/
+/wp-content/plugins/optinmonster/
+
+# Hosting-side security tooling, generated on the server
+/wp-content/imunify-security/

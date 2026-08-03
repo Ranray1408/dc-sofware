@@ -15,7 +15,7 @@ require THEME_DIR . '/src/inc/enqueue-scripts.php';
 
 
 /* Disable WordPress Admin Bar for all users */
-add_filter('show_admin_bar', '__return_false');
+//add_filter('show_admin_bar', '__return_false');
 
 function dinamyc_grid_class($count_of_elements, $is_slider = false) {
 

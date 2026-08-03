@@ -94,3 +94,49 @@ function get_popup_class($href) {
 add_theme_support('widgets');
 
 add_filter('wpcf7_autop_or_not', '__return_false');
+
+
+/**
+ * Returns the title of the currently viewed page
+ *
+ * @return string
+ */
+function get_current_page_title() {
+    if (is_singular()) {
+        return get_the_title(get_queried_object_id());
+    }
+
+    if (is_home()) {
+        $posts_page_id = (int) get_option('page_for_posts');
+
+        return $posts_page_id ? get_the_title($posts_page_id) : get_bloginfo('name');
+    }
+
+    if (is_post_type_archive()) {
+        return post_type_archive_title('', false);
+    }
+
+    if (is_tax() || is_category() || is_tag()) {
+        return single_term_title('', false);
+    }
+
+    return wp_get_document_title();
+}
+
+/**
+ * Fills the CF7 [hidden page-title] tag with the current page title,
+ * so forms rendered outside the loop (footer popup) still report the page
+ *
+ * @param WPCF7_FormTag $tag Form tag being rendered
+ * @return WPCF7_FormTag
+ */
+function fill_cf7_page_title_tag($tag) {
+    if ($tag['basetype'] !== 'hidden' || $tag['name'] !== 'page-title') {
+        return $tag;
+    }
+
+    $tag['values'] = array(get_current_page_title());
+
+    return $tag;
+}
+add_filter('wpcf7_form_tag', 'fill_cf7_page_title_tag');

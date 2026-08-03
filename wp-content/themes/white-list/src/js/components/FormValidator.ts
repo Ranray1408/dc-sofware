@@ -17,6 +17,7 @@ export class FormValidator {
 	private validateRules: Record<string, RegExp> = {
 		'js-validate-phone': /^[0-9+]{6,13}$/,
 		'js-validate-name': /^[a-zA-Z\u0400-\u04FF]{2,30}$/,
+		'js-validate-full-name': /^[a-zA-ZЀ-ӿ][a-zA-ZЀ-ӿ'’-]{1,29}(?:\s+[a-zA-ZЀ-ӿ][a-zA-ZЀ-ӿ'’-]{1,29}){1,2}$/,
 		'js-validate-email': /^\w+([.-]?\w+)*@\w+([.-]?\w+)*(\.\w{2,3})+$/,
 		'js-validate-min-sum-500': /^(?:[5-9]\d{2}|[1-9]\d{3,})$/
 	};
